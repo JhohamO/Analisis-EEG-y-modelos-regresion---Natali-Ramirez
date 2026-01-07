@@ -1,0 +1,14 @@
+# Carpetas confidenciales
+Archivos_limpios/*
+Datos_originales/*
+
+# Mantener placeholders
+!Archivos_limpios/.gitkeep
+!Datos_originales/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.env
